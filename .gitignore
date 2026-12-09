@@ -1,0 +1,19 @@
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets: never commit API keys
+.env
+
+# data and large files
+data/raw/
+*.db
+*.sqlite3
+
+# editor
+.vscode/
+*.egg-info/
